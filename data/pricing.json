@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "2026.07.28",
-    "last_updated": "2026-07-28T12:00:00.000Z",
-    "sources_verified": 4,
+    "last_updated": "2026-07-28T15:00:00.000Z",
+    "sources_verified": 14,
     "pipeline_version": "1.2.0"
   },
   "model_families": [
@@ -13,7 +13,7 @@
       "color": "#ef4444",
       "description": "State-of-the-art reasoning. Best for complex research, agent workflows.",
       "gpqa_range": [
-        67,
+        66,
         100
       ]
     },
@@ -25,7 +25,7 @@
       "description": "Strong capability, production-grade balance of cost and quality.",
       "gpqa_range": [
         50.5,
-        67
+        66
       ]
     },
     {
@@ -862,21 +862,6 @@
       "popularity_rank": 39
     },
     {
-      "id": "moonshot-kimi-k2-5",
-      "provider_id": "moonshot",
-      "name": "Kimi K2.5",
-      "family_id": "advanced",
-      "context_window_tokens": 256000,
-      "release_date": "2026-02-01",
-      "api_string": "kimi-k2.5",
-      "tier_score": 64,
-      "benchmark_gpqa_real": null,
-      "modalities": [
-        "text"
-      ],
-      "popularity_rank": 40
-    },
-    {
       "id": "zhipu-glm-5-2",
       "provider_id": "zhipu",
       "name": "GLM-5.2",
@@ -1079,6 +1064,54 @@
         "audio"
       ],
       "popularity_rank": 5
+    },
+    {
+      "id": "mistral-medium-3-5",
+      "provider_id": "mistral",
+      "name": "Mistral Medium 3.5",
+      "family_id": "advanced",
+      "context_window_tokens": 128000,
+      "release_date": "2026-04-01",
+      "api_string": "mistral-medium-3.5",
+      "tier_score": 56,
+      "benchmark_gpqa_real": null,
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "popularity_rank": 28
+    },
+    {
+      "id": "moonshot-kimi-k3",
+      "provider_id": "moonshot",
+      "name": "Kimi K3",
+      "family_id": "frontier",
+      "context_window_tokens": 1000000,
+      "release_date": "2026-07-27",
+      "api_string": "kimi-k3",
+      "tier_score": 74,
+      "benchmark_gpqa_real": 93.5,
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "popularity_rank": 12
+    },
+    {
+      "id": "moonshot-kimi-k2-7-code",
+      "provider_id": "moonshot",
+      "name": "Kimi K2.7 Code",
+      "family_id": "advanced",
+      "context_window_tokens": 256000,
+      "release_date": "2026-07-01",
+      "api_string": "kimi-k2.7-code",
+      "tier_score": 62,
+      "benchmark_gpqa_real": null,
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "popularity_rank": 36
     }
   ],
   "api_plans": [
@@ -1294,7 +1327,7 @@
       },
       "context_window_tokens": 1000000,
       "notes": "Off-peak discount up to 75%",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "deepseek-v4-flash-api",
@@ -1308,7 +1341,7 @@
       },
       "context_window_tokens": 1000000,
       "notes": "Off-peak discount up to 75%",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "alibaba-qwen-3-7-max-api",
@@ -1323,7 +1356,7 @@
       },
       "context_window_tokens": 1000000,
       "notes": "Via DashScope",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "alibaba-qwen-3-7-plus-api",
@@ -1338,7 +1371,7 @@
       },
       "context_window_tokens": 256000,
       "notes": "International (Singapore) endpoint, standard list price; batch = 50% of realtime.",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "alibaba-qwen-3-6-flash-api",
@@ -1353,7 +1386,7 @@
       },
       "context_window_tokens": 256000,
       "notes": "International (Singapore) endpoint, standard list price; batch = 50% of realtime.",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "mistral-large-3-api",
@@ -1369,7 +1402,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "mistral-small-4-api",
@@ -1385,7 +1418,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "groq-llama-3-1-8b-api",
@@ -1398,7 +1431,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "Llama (Meta) hosted by Groq; batch −50%",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "groq-llama-4-scout-api",
@@ -1411,7 +1444,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "Llama (Meta) hosted by Groq",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "groq-llama-3-3-70b-api",
@@ -1424,7 +1457,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "Llama (Meta) hosted by Groq",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "groq-gpt-oss-120b-api",
@@ -1438,7 +1471,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "OpenAI open-weight hosted by Groq",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "together-deepseek-v4-pro-api",
@@ -1452,7 +1485,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "DeepSeek hosted by Together; batch −75%",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "together-qwen-3-7-max-api",
@@ -1466,7 +1499,7 @@
       },
       "context_window_tokens": 256000,
       "notes": "Qwen (Alibaba) hosted by Together",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "together-glm-5-2-api",
@@ -1480,7 +1513,7 @@
       },
       "context_window_tokens": 200000,
       "notes": "GLM (Zhipu) hosted by Together",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "together-gpt-oss-120b-api",
@@ -1493,7 +1526,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "OpenAI open-weight hosted by Together",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "cohere-command-r-plus-api",
@@ -1506,7 +1539,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "cohere-command-r-api",
@@ -1519,7 +1552,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "fireworks-deepseek-v4-pro-api",
@@ -1589,21 +1622,7 @@
       },
       "context_window_tokens": 256000,
       "notes": "Cached input $0.16/MTok",
-      "verified_date": "2026-06-29"
-    },
-    {
-      "id": "moonshot-kimi-k2-5-api",
-      "provider_id": "moonshot",
-      "model_id": "moonshot-kimi-k2-5",
-      "plan_type": "api",
-      "pricing": {
-        "input_per_mtok": 0.6,
-        "output_per_mtok": 3,
-        "cached_input_per_mtok": 0.1
-      },
-      "context_window_tokens": 256000,
-      "notes": "Cached input $0.10/MTok",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "zhipu-glm-5-2-api",
@@ -1617,7 +1636,7 @@
       },
       "context_window_tokens": 200000,
       "notes": "",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "zhipu-glm-4-7-flash-api",
@@ -1630,7 +1649,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "Free tier model",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "deepinfra-llama-3-3-70b-api",
@@ -1643,7 +1662,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "Llama (Meta) hosted by DeepInfra",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "deepinfra-deepseek-v4-pro-api",
@@ -1656,7 +1675,7 @@
       },
       "context_window_tokens": 128000,
       "notes": "DeepSeek hosted by DeepInfra",
-      "verified_date": "2026-06-29"
+      "verified_date": "2026-07-28"
     },
     {
       "id": "openrouter-claude-opus-4-8-api",
@@ -1767,6 +1786,47 @@
       },
       "context_window_tokens": 1048576,
       "notes": "Cheaper output than Gemini 3.5 Flash ($9). Context caching + storage extra.",
+      "verified_date": "2026-07-28"
+    },
+    {
+      "id": "mistral-medium-3-5-api",
+      "provider_id": "mistral",
+      "model_id": "mistral-medium-3-5",
+      "plan_type": "api",
+      "pricing": {
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 7.5
+      },
+      "context_window_tokens": 128000,
+      "notes": "Mistral's April 2026 flagship API model (128B, multimodal). 50% batch discount available.",
+      "verified_date": "2026-07-28"
+    },
+    {
+      "id": "moonshot-kimi-k3-api",
+      "provider_id": "moonshot",
+      "model_id": "moonshot-kimi-k3",
+      "plan_type": "api",
+      "pricing": {
+        "input_per_mtok": 3,
+        "output_per_mtok": 15,
+        "cached_input_per_mtok": 0.3
+      },
+      "context_window_tokens": 1000000,
+      "notes": "Flagship (open weights, shipped 2026-07-27). Cache-hit input $0.30 (90% off).",
+      "verified_date": "2026-07-28"
+    },
+    {
+      "id": "moonshot-kimi-k2-7-code-api",
+      "provider_id": "moonshot",
+      "model_id": "moonshot-kimi-k2-7-code",
+      "plan_type": "api",
+      "pricing": {
+        "input_per_mtok": 0.95,
+        "output_per_mtok": 4,
+        "cached_input_per_mtok": 0.19
+      },
+      "context_window_tokens": 256000,
+      "notes": "Dedicated coding model, multimodal. Cache-hit input $0.19. High-speed variant is $8/MTok output.",
       "verified_date": "2026-07-28"
     }
   ],
@@ -2420,7 +2480,7 @@
       "comparable_plans": [
         "anthropic-max-5x"
       ],
-      "verified_date": "2026-06-24",
+      "verified_date": "2026-07-28",
       "id": "cerebras-code-pro",
       "provider_id": "cerebras",
       "name": "Cerebras Code Pro",
@@ -2461,7 +2521,7 @@
         "anthropic-max-20x",
         "openai-pro-200"
       ],
-      "verified_date": "2026-06-24",
+      "verified_date": "2026-07-28",
       "id": "cerebras-code-max",
       "provider_id": "cerebras",
       "name": "Cerebras Code Max",

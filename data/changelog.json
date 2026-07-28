@@ -1,6 +1,78 @@
 {
   "changes": [
     {
+      "timestamp": "2026-07-28T15:00:00.000Z",
+      "provider": "moonshot",
+      "field": "models.moonshot-kimi-k2-5",
+      "old_value": "Kimi K2.5",
+      "new_value": "removed (retired from Moonshot lineup)",
+      "source": "https://platform.kimi.ai/docs/pricing/chat"
+    },
+    {
+      "timestamp": "2026-07-28T15:00:00.000Z",
+      "provider": "mistral",
+      "field": "models.mistral-medium-3-5",
+      "old_value": "(absent)",
+      "new_value": "Mistral Medium 3.5, advanced, tier_score 56, real GPQA null",
+      "source": "see api_plan source"
+    },
+    {
+      "timestamp": "2026-07-28T15:00:00.000Z",
+      "provider": "moonshot",
+      "field": "models.moonshot-kimi-k3",
+      "old_value": "(absent)",
+      "new_value": "Kimi K3, frontier, tier_score 74, real GPQA 93.5",
+      "source": "see api_plan source"
+    },
+    {
+      "timestamp": "2026-07-28T15:00:00.000Z",
+      "provider": "moonshot",
+      "field": "models.moonshot-kimi-k2-7-code",
+      "old_value": "(absent)",
+      "new_value": "Kimi K2.7 Code, advanced, tier_score 62, real GPQA null",
+      "source": "see api_plan source"
+    },
+    {
+      "timestamp": "2026-07-28T15:00:00.000Z",
+      "provider": "mistral",
+      "field": "api_plans.mistral-medium-3-5-api",
+      "old_value": "(absent)",
+      "new_value": "in 1.5 / out 7.5 per MTok",
+      "source": "benchlm.ai/mistral/api-pricing + cloudzero.com (docs.mistral.ai lists model, not price)"
+    },
+    {
+      "timestamp": "2026-07-28T15:00:00.000Z",
+      "provider": "moonshot",
+      "field": "api_plans.moonshot-kimi-k3-api",
+      "old_value": "(absent)",
+      "new_value": "in 3 / out 15 per MTok",
+      "source": "together.ai/pricing + benchlm.ai/moonshot/api-pricing"
+    },
+    {
+      "timestamp": "2026-07-28T15:00:00.000Z",
+      "provider": "moonshot",
+      "field": "api_plans.moonshot-kimi-k2-7-code-api",
+      "old_value": "(absent)",
+      "new_value": "in 0.95 / out 4 per MTok",
+      "source": "together.ai/pricing + kimi.com/resources/kimi-k2-7-code-pricing"
+    },
+    {
+      "timestamp": "2026-07-28T15:00:00.000Z",
+      "provider": "(schema)",
+      "field": "model_families.frontier.gpqa_range",
+      "old_value": "67-100",
+      "new_value": "66-100",
+      "source": "tier recalibration to current lineup tier_scores"
+    },
+    {
+      "timestamp": "2026-07-28T15:00:00.000Z",
+      "provider": "(schema)",
+      "field": "model_families.advanced.gpqa_range",
+      "old_value": "50.5-67",
+      "new_value": "50.5-66",
+      "source": "tier recalibration to current lineup tier_scores"
+    },
+    {
       "timestamp": "2026-07-28T12:00:00.000Z",
       "provider": "anthropic",
       "field": "models.claude-opus-5",
