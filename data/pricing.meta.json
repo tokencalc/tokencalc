@@ -1,7 +1,7 @@
 {
-  "version": "2026.07.28",
-  "last_updated": "2026-07-28T15:00:00.000Z",
-  "sources_verified": 14,
+  "version": "2026.08.18",
+  "last_updated": "2026-08-18T14:00:00.000Z",
+  "sources_verified": 11,
   "pipeline_version": "1.2.0",
   "sources": [
     "https://www.anthropic.com/pricing",
@@ -26,6 +26,160 @@
     "https://deepinfra.com/pricing"
   ],
   "changelog": [
+    {
+      "date": "2026-08-18",
+      "provider": "deepseek",
+      "field": "models.deepseek-v3-2",
+      "old_value": "DeepSeek V3.2",
+      "new_value": "removed (retired from DeepSeek lineup)"
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "google",
+      "field": "models.gemini-3-7-flash",
+      "old_value": "(absent)",
+      "new_value": "Gemini 3.7 Flash, advanced, tier_score 58, real GPQA null"
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "xai",
+      "field": "models.grok-4-6",
+      "old_value": "(absent)",
+      "new_value": "Grok 4.6, frontier, tier_score 79, real GPQA null"
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "google",
+      "field": "api_plans.google-gemini-3-7-flash-api",
+      "old_value": "(absent)",
+      "new_value": "in 0.75 / out 3.75 per MTok"
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "xai",
+      "field": "api_plans.xai-grok-4-6-api",
+      "old_value": "(absent)",
+      "new_value": "in 2 / out 6 per MTok"
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "anthropic",
+      "field": "api_plans.anthropic-sonnet-5-api.input_per_mtok",
+      "old_value": 3,
+      "new_value": 2
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "anthropic",
+      "field": "api_plans.anthropic-sonnet-5-api.output_per_mtok",
+      "old_value": 15,
+      "new_value": 10
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "openai",
+      "field": "api_plans.openai-o3-api.input_per_mtok",
+      "old_value": 10,
+      "new_value": 2
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "openai",
+      "field": "api_plans.openai-o3-api.output_per_mtok",
+      "old_value": 40,
+      "new_value": 8
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "openai",
+      "field": "api_plans.openai-o3-api.cached_input_per_mtok",
+      "old_value": 2.5,
+      "new_value": 0.5
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "google",
+      "field": "api_plans.google-gemini-3-6-flash-api.input_per_mtok",
+      "old_value": 1.5,
+      "new_value": 0.75
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "google",
+      "field": "api_plans.google-gemini-3-6-flash-api.output_per_mtok",
+      "old_value": 7.5,
+      "new_value": 3.75
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-pro-api.input_per_mtok",
+      "old_value": 0.435,
+      "new_value": 1.32
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-pro-api.output_per_mtok",
+      "old_value": 0.87,
+      "new_value": 3.96
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-pro-api.cached_input_per_mtok",
+      "old_value": 0.003625,
+      "new_value": 0.044
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-flash-api.input_per_mtok",
+      "old_value": 0.14,
+      "new_value": 0.44
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-flash-api.output_per_mtok",
+      "old_value": 0.28,
+      "new_value": 1.32
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-flash-api.cached_input_per_mtok",
+      "old_value": 0.0028,
+      "new_value": 0.014
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "together",
+      "field": "api_plans.together-deepseek-v4-pro-api.input_per_mtok",
+      "old_value": 1.74,
+      "new_value": 1.32
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "together",
+      "field": "api_plans.together-deepseek-v4-pro-api.output_per_mtok",
+      "old_value": 3.48,
+      "new_value": 3.96
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "xai",
+      "field": "subscriptions.xai-supergrok.included_model_ids",
+      "old_value": "grok-4-3,grok-4-20,grok-4-5",
+      "new_value": "grok-4-3,grok-4-20,grok-4-5,grok-4-6"
+    },
+    {
+      "date": "2026-08-18",
+      "provider": "xai",
+      "field": "subscriptions.xai-supergrok-heavy.included_model_ids",
+      "old_value": "grok-4-3,grok-4-20,grok-4-5",
+      "new_value": "grok-4-3,grok-4-20,grok-4-5,grok-4-6"
+    },
     {
       "date": "2026-07-28",
       "provider": "moonshot",

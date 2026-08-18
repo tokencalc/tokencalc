@@ -1,6 +1,182 @@
 {
   "changes": [
     {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "deepseek",
+      "field": "models.deepseek-v3-2",
+      "old_value": "DeepSeek V3.2",
+      "new_value": "removed (retired from DeepSeek lineup)",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "google",
+      "field": "models.gemini-3-7-flash",
+      "old_value": "(absent)",
+      "new_value": "Gemini 3.7 Flash, advanced, tier_score 58, real GPQA null",
+      "source": "see api_plan source"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "xai",
+      "field": "models.grok-4-6",
+      "old_value": "(absent)",
+      "new_value": "Grok 4.6, frontier, tier_score 79, real GPQA null",
+      "source": "see api_plan source"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "google",
+      "field": "api_plans.google-gemini-3-7-flash-api",
+      "old_value": "(absent)",
+      "new_value": "in 0.75 / out 3.75 per MTok",
+      "source": "https://ai.google.dev/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "xai",
+      "field": "api_plans.xai-grok-4-6-api",
+      "old_value": "(absent)",
+      "new_value": "in 2 / out 6 per MTok",
+      "source": "https://docs.x.ai/docs/models"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "anthropic",
+      "field": "api_plans.anthropic-sonnet-5-api.input_per_mtok",
+      "old_value": 3,
+      "new_value": 2,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "anthropic",
+      "field": "api_plans.anthropic-sonnet-5-api.output_per_mtok",
+      "old_value": 15,
+      "new_value": 10,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "openai",
+      "field": "api_plans.openai-o3-api.input_per_mtok",
+      "old_value": 10,
+      "new_value": 2,
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "openai",
+      "field": "api_plans.openai-o3-api.output_per_mtok",
+      "old_value": 40,
+      "new_value": 8,
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "openai",
+      "field": "api_plans.openai-o3-api.cached_input_per_mtok",
+      "old_value": 2.5,
+      "new_value": 0.5,
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "google",
+      "field": "api_plans.google-gemini-3-6-flash-api.input_per_mtok",
+      "old_value": 1.5,
+      "new_value": 0.75,
+      "source": "https://ai.google.dev/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "google",
+      "field": "api_plans.google-gemini-3-6-flash-api.output_per_mtok",
+      "old_value": 7.5,
+      "new_value": 3.75,
+      "source": "https://ai.google.dev/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-pro-api.input_per_mtok",
+      "old_value": 0.435,
+      "new_value": 1.32,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-pro-api.output_per_mtok",
+      "old_value": 0.87,
+      "new_value": 3.96,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-pro-api.cached_input_per_mtok",
+      "old_value": 0.003625,
+      "new_value": 0.044,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-flash-api.input_per_mtok",
+      "old_value": 0.14,
+      "new_value": 0.44,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-flash-api.output_per_mtok",
+      "old_value": 0.28,
+      "new_value": 1.32,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "deepseek",
+      "field": "api_plans.deepseek-v4-flash-api.cached_input_per_mtok",
+      "old_value": 0.0028,
+      "new_value": 0.014,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "together",
+      "field": "api_plans.together-deepseek-v4-pro-api.input_per_mtok",
+      "old_value": 1.74,
+      "new_value": 1.32,
+      "source": "https://www.together.ai/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "together",
+      "field": "api_plans.together-deepseek-v4-pro-api.output_per_mtok",
+      "old_value": 3.48,
+      "new_value": 3.96,
+      "source": "https://www.together.ai/pricing"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "xai",
+      "field": "subscriptions.xai-supergrok.included_model_ids",
+      "old_value": "grok-4-3,grok-4-20,grok-4-5",
+      "new_value": "grok-4-3,grok-4-20,grok-4-5,grok-4-6",
+      "source": "Grok 4.6 is the new flagship on the consumer app"
+    },
+    {
+      "timestamp": "2026-08-18T14:00:00.000Z",
+      "provider": "xai",
+      "field": "subscriptions.xai-supergrok-heavy.included_model_ids",
+      "old_value": "grok-4-3,grok-4-20,grok-4-5",
+      "new_value": "grok-4-3,grok-4-20,grok-4-5,grok-4-6",
+      "source": "Grok 4.6 is the new flagship on the consumer app"
+    },
+    {
       "timestamp": "2026-07-28T15:00:00.000Z",
       "provider": "moonshot",
       "field": "models.moonshot-kimi-k2-5",
